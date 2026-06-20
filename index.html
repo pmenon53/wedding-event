@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApnaBoy &amp; ApnaGirl's Wedding</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ================= NAME ENTRY GATE ================= -->
+  <div id="name-gate" class="name-gate">
+    <div class="name-gate__bg"></div>
+    <div class="name-gate__overlay"></div>
+
+    <div class="name-gate__card">
+      <span class="corner corner--tl"></span>
+      <span class="corner corner--tr"></span>
+      <span class="corner corner--bl"></span>
+      <span class="corner corner--br"></span>
+
+      <h2 class="name-gate__heading">Welcome to Our Wedding</h2>
+      <p class="name-gate__subheading">Please let us know your name</p>
+
+      <form id="name-gate-form" class="name-gate__form" novalidate>
+        <label for="guest-name" class="sr-only">Your name</label>
+        <input
+          type="text"
+          id="guest-name"
+          name="guest-name"
+          class="name-gate__input"
+          placeholder="Enter your name here"
+          autocomplete="off"
+          maxlength="50"
+        />
+        <button type="submit" class="name-gate__submit">Submit</button>
+      </form>
+
+      <p class="name-gate__footer">We look forward to celebrating with you!</p>
+    </div>
+  </div>
+
+  <div id="page-content" class="page-content" inert aria-hidden="true">
+
+  <!-- ================= HERO ================= -->
+  <section id="hero" class="section section--hero">
+    <div class="hero-photos">
+      <img class="hero-photo" src="images/couple-1.jpg" alt="ApnaBoy and ApnaGirl" loading="eager" decoding="async" />
+      <img class="hero-photo" src="images/couple-2.jpg" alt="" loading="lazy" decoding="async" />
+      <img class="hero-photo" src="images/couple-3.jpg" alt="" loading="lazy" decoding="async" />
+      <img class="hero-photo" src="images/couple-4.jpg" alt="" loading="lazy" decoding="async" />
+      <img class="hero-photo" src="images/couple-5.jpg" alt="" loading="lazy" decoding="async" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-petals" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="hero-kicker">You are invited to the wedding of</p>
+      <h1 class="hero-names">ApnaBoy <span class="amp">&amp;</span> ApnaGirl</h1>
+      <div class="divider"></div>
+      <p class="hero-date">Tuesday, the 24th of November, 2026</p>
+      <p class="hero-venue">The Rooftop &middot; One Madison Avenue, New York</p>
+      <p class="hero-greeting" id="hero-greeting"></p>
+      <p class="hero-subtext" id="hero-subtext"></p>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">&darr;</div>
+  </section>
+
+  <!-- ================= COUNTDOWN ================= -->
+  <section id="countdown" class="section section--countdown">
+    <div class="container">
+      <div class="divider"></div>
+      <p class="countdown-kicker">Counting down to the Haldi Ceremony</p>
+      <h2 class="section-heading" id="countdown-heading">The Day is Almost Here</h2>
+
+      <div class="countdown-grid">
+        <div class="countdown-item">
+          <span class="countdown-number" data-unit="days">00</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" data-unit="hours">00</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" data-unit="minutes">00</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" data-unit="seconds">00</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+
+      <p class="countdown-passed">The Haldi Ceremony has begun &mdash; we can&rsquo;t wait to celebrate with you!</p>
+
+      <p class="countdown-sub">24 November 2026 &middot; The Rooftop, New York</p>
+    </div>
+  </section>
+
+  <!-- ================= TIMELINE ================= -->
+  <section id="timeline" class="section section--timeline">
+    <div class="container">
+      <h2 class="section-heading">The Wedding Day</h2>
+      <div class="divider"></div>
+
+      <div class="timeline-list">
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img src="images/event-haldi.png" alt="Haldi ceremony decor" loading="lazy" decoding="async" />
+          </div>
+          <div class="timeline-detail">
+            <p class="timeline-time">11:00 AM</p>
+            <h3 class="timeline-event">Haldi Ceremony</h3>
+            <p class="timeline-text">The celebrations begin with the traditional Haldi ceremony.</p>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img src="images/event-sangeet.png" alt="Mehendi and Sangeet ceremony decor" loading="lazy" decoding="async" />
+          </div>
+          <div class="timeline-detail">
+            <p class="timeline-time">2:00 PM</p>
+            <h3 class="timeline-event">Mehendi &amp; Sangeet</h3>
+            <p class="timeline-text">An afternoon of henna, music, and dance.</p>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img src="images/event-dinner-buffet.png" alt="Reception dinner buffet" loading="lazy" decoding="async" />
+          </div>
+          <div class="timeline-detail">
+            <p class="timeline-time">8:00 PM</p>
+            <h3 class="timeline-event">Reception &amp; Dinner</h3>
+            <p class="timeline-text">Join us for dinner and a night of celebration.</p>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img src="images/event-phere.png" alt="Phere wedding ceremony" loading="lazy" decoding="async" />
+          </div>
+          <div class="timeline-detail">
+            <p class="timeline-time">12:00 AM (Midnight)</p>
+            <h3 class="timeline-event">Wedding Ceremony (Phere)</h3>
+            <p class="timeline-text">The sacred vows are taken as the day turns to night.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VIDEO ================= -->
+  <section id="video" class="section section--video">
+    <div class="container">
+      <h2 class="section-heading section-heading--light">Our Pre-Wedding Story</h2>
+      <div class="divider divider--light"></div>
+
+      <div class="video-wrapper" id="video-wrapper" data-video-id="jAnp7UiGFZk">
+        <img
+          class="video-thumbnail"
+          id="video-thumbnail"
+          src="https://img.youtube.com/vi/jAnp7UiGFZk/maxresdefault.jpg"
+          alt="Pre-wedding video preview"
+          loading="lazy"
+          decoding="async"
+        />
+        <button type="button" class="video-play-button" id="video-play-button" aria-label="Play pre-wedding video">
+        </button>
+      </div>
+
+      <p class="video-caption">A few moments from the past year we wanted to share with you.</p>
+    </div>
+  </section>
+
+  <!-- ================= VENUE / MAP ================= -->
+  <section id="venue" class="section section--venue">
+    <div class="venue-photos">
+      <img class="venue-photo" src="images/venue-lawn.png" alt="" loading="lazy" decoding="async" />
+      <img class="venue-photo" src="images/venue-entrance.png" alt="" loading="lazy" decoding="async" />
+      <img class="venue-photo" src="images/venue-pool.png" alt="" loading="lazy" decoding="async" />
+    </div>
+    <div class="venue-overlay"></div>
+
+    <div class="container venue-layout">
+      <div class="venue-card">
+        <h2 class="section-heading">Where It Happens</h2>
+        <div class="divider"></div>
+        <p class="venue-name">The Rooftop</p>
+        <p class="venue-address">One Madison Avenue, New York, NY 10010</p>
+        <p class="venue-date">Tuesday, 24 November 2026</p>
+        <a
+          class="btn btn--primary"
+          href="https://maps.app.goo.gl/aTcGbwSgpwFgwHPW7"
+          target="_blank"
+          rel="noopener"
+        >
+          Get Directions &rarr;
+        </a>
+      </div>
+
+      <div class="map-wrapper">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3022.9494429358933!2d-73.98945692341842!3d40.74113797138941!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDDCsDQ0JzI4LjEiTiA3M8KwNTknMTIuOCJX!5e0!3m2!1sen!2sus!4v1781965273525!5m2!1sen!2sus"
+          width="100%"
+          height="100%"
+          style="border: 0;"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Wedding venue location"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RSVP ================= -->
+  <section id="rsvp" class="section section--rsvp">
+    <div class="container">
+      <div class="rsvp-card">
+        <h2 class="section-heading" id="rsvp-heading">Will You Be Joining Us?</h2>
+        <div class="divider"></div>
+
+        <form id="rsvp-form" class="rsvp-form" novalidate>
+          <fieldset class="rsvp-attending">
+            <legend class="sr-only">Will you be attending?</legend>
+            <label class="rsvp-radio">
+              <input type="radio" name="attending" value="yes" />
+              <span>Yes, I will be there</span>
+            </label>
+            <label class="rsvp-radio">
+              <input type="radio" name="attending" value="no" />
+              <span>Sadly, I cannot make it</span>
+            </label>
+          </fieldset>
+
+          <div class="rsvp-conditional" id="rsvp-conditional" hidden>
+            <label class="rsvp-field" for="rsvp-headcount">
+              How many people in your party?
+              <input type="number" id="rsvp-headcount" name="headcount" min="1" max="10" value="1" />
+            </label>
+
+            <label class="rsvp-field" for="rsvp-notes">
+              Any dietary requirements or notes?
+              <textarea id="rsvp-notes" name="dietaryNotes" rows="3" placeholder="Optional"></textarea>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn--primary rsvp-submit" id="rsvp-submit">
+            <span class="rsvp-submit__label">RSVP Now</span>
+          </button>
+
+          <p class="rsvp-error" id="rsvp-error" role="alert" aria-live="polite" hidden></p>
+        </form>
+
+        <div class="rsvp-result" id="rsvp-result" hidden>
+          <div class="rsvp-burst" id="rsvp-burst" aria-hidden="true"></div>
+          <p class="rsvp-result__title" id="rsvp-result-title"></p>
+          <p class="rsvp-result__body" id="rsvp-result-body"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <p class="footer-names">ApnaBoy &amp; ApnaGirl</p>
+    <p class="footer-meta">24 November 2026 &middot; New York</p>
+    <p class="footer-made">Made with &hearts;</p>
+  </footer>
+
+  </div>
+
+  <script src="js/rsvpService.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
